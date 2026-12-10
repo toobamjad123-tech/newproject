@@ -1,0 +1,42 @@
+{
+  "files": {
+    "main.css": "/newproject/static/css/main.b488e85f.css",
+    "main.js": "/newproject/static/js/main.c232537e.js",
+    "static/js/453.ab83ea94.chunk.js": "/newproject/static/js/453.ab83ea94.chunk.js",
+    "static/media/Sooji.jpg": "/newproject/static/media/Sooji.c05fd299af9bac4c8a27.jpg",
+    "static/media/download 1.jpg": "/newproject/static/media/download 1.0fc72dd0c3106c9797dd.jpg",
+    "static/media/Raita.jpg": "/newproject/static/media/Raita.faed5fe2817f2b4707d4.jpg",
+    "static/media/Nuggets Fries.jpg": "/newproject/static/media/Nuggets Fries.0ad5cee23b7adc70cf34.jpg",
+    "static/media/Donner.jpg": "/newproject/static/media/Donner.7a887a5212918e54d80c.jpg",
+    "static/media/Crispy.jpg": "/newproject/static/media/Crispy.9cd611215ca1686594bf.jpg",
+    "static/media/Quinoa.webp": "/newproject/static/media/Quinoa.009a555181752d149091.webp",
+    "static/media/Afghani Pulao.jpg": "/newproject/static/media/Afghani Pulao.a5bffa53f427a136d978.jpg",
+    "static/media/1.jpg": "/newproject/static/media/1.639af1f0cbfbd8267826.jpg",
+    "static/media/Korean.webp": "/newproject/static/media/Korean.16db0313b7c2a38290fc.webp",
+    "static/media/Basbousa.webp": "/newproject/static/media/Basbousa.6f49628e539cfc0355c4.webp",
+    "static/media/2.jpg": "/newproject/static/media/2.d96f3ca0506cd5ae17b7.jpg",
+    "static/media/3 Easy Chutney.webp": "/newproject/static/media/3 Easy Chutney.c4694892a24ed1c0f37e.webp",
+    "static/media/8.jpg": "/newproject/static/media/8.c4c649c6d3a8602e77c4.jpg",
+    "static/media/3.jpg": "/newproject/static/media/3.a957b73b084ce2304007.jpg",
+    "static/media/5.webp": "/newproject/static/media/5.a690ff38562235196e52.webp",
+    "static/media/6.webp": "/newproject/static/media/6.2488286a1d59521c1209.webp",
+    "static/media/prawn.jpg": "/newproject/static/media/prawn.9c546c6d0d947dc284da.jpg",
+    "static/media/Mutton.jpg": "/newproject/static/media/Mutton.091d046ecf005809736e.jpg",
+    "static/media/images1.jpg": "/newproject/static/media/images1.2d5e8f996398d78fc1d3.jpg",
+    "static/media/Chocolate.jpg": "/newproject/static/media/Chocolate.06c9961c96ad4902d2fc.jpg",
+    "static/media/images.jpg": "/newproject/static/media/images.5bccf4607c273a95f6f8.jpg",
+    "static/media/7.webp": "/newproject/static/media/7.29633df3ae363b0c3db8.webp",
+    "static/media/dum.jpg": "/newproject/static/media/dum.fcdc394225947c49e743.jpg",
+    "static/media/Homemade.jpg": "/newproject/static/media/Homemade.c83b9f0f3aaa810085ac.jpg",
+    "static/media/Morocon.jpg": "/newproject/static/media/Morocon.9e7fac76d16b2f3cfb89.jpg",
+    "static/media/4.webp": "/newproject/static/media/4.d018f6a0f6b870078c6e.webp",
+    "index.html": "/newproject/index.html",
+    "main.b488e85f.css.map": "/newproject/static/css/main.b488e85f.css.map",
+    "main.c232537e.js.map": "/newproject/static/js/main.c232537e.js.map",
+    "453.ab83ea94.chunk.js.map": "/newproject/static/js/453.ab83ea94.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b488e85f.css",
+    "static/js/main.c232537e.js"
+  ]
+}

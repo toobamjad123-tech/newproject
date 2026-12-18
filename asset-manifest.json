@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/newproject/static/css/main.b488e85f.css",
-    "main.js": "/newproject/static/js/main.1d11fd94.js",
+    "main.css": "/newproject/static/css/main.186ab212.css",
+    "main.js": "/newproject/static/js/main.92722ed3.js",
     "static/js/453.ab83ea94.chunk.js": "/newproject/static/js/453.ab83ea94.chunk.js",
     "static/media/Sooji.jpg": "/newproject/static/media/Sooji.c05fd299af9bac4c8a27.jpg",
     "static/media/download 1.jpg": "/newproject/static/media/download 1.0fc72dd0c3106c9797dd.jpg",
@@ -31,12 +31,12 @@
     "static/media/Morocon.jpg": "/newproject/static/media/Morocon.9e7fac76d16b2f3cfb89.jpg",
     "static/media/4.webp": "/newproject/static/media/4.d018f6a0f6b870078c6e.webp",
     "index.html": "/newproject/index.html",
-    "main.b488e85f.css.map": "/newproject/static/css/main.b488e85f.css.map",
-    "main.1d11fd94.js.map": "/newproject/static/js/main.1d11fd94.js.map",
+    "main.186ab212.css.map": "/newproject/static/css/main.186ab212.css.map",
+    "main.92722ed3.js.map": "/newproject/static/js/main.92722ed3.js.map",
     "453.ab83ea94.chunk.js.map": "/newproject/static/js/453.ab83ea94.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.b488e85f.css",
-    "static/js/main.1d11fd94.js"
+    "static/css/main.186ab212.css",
+    "static/js/main.92722ed3.js"
   ]
 }
